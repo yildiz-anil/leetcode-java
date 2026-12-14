@@ -4,4 +4,4 @@
 
 | Date | # | Problem | Pattern | Difficulty  | Status |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-14 | 1 | Two Sum | Arrays & Hashing | Easy |  TODO |
+| 2026-12-14 | 1 | Two Sum | Arrays & Hashing | Easy |  ✅ |
