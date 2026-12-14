@@ -16,13 +16,14 @@ import java.util.Map;
 public class P0001TwoSum {
 
     public int[] twoSum(int[] nums, int target) {
-        Map<Integer, Integer> seen = new HashMap<>();
+        Map<Integer, Integer> map = new HashMap<>();
         for (int i = 0; i < nums.length; i++) {
-            Integer j = seen.get(target - nums[i]);
+            int complement = target - nums[i];
+            Integer j = map.get(complement);
             if (j != null) {
-                return new int[] {j, i};
+                return new int[]{j, i};
             }
-            seen.put(nums[i], i);
+            map.put(nums[i], i);
         }
         throw new IllegalArgumentException("No two sum solution");
     }
