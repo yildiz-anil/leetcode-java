@@ -1,7 +1,7 @@
-# İlerleme
+# Progress
 
-`REVIEW` = 25 dakikada çözülemedi, ertesi gün çözüme bakılarak yeniden yazıldı. H9'da sıfırdan tekrar çözülecek.
+`REVIEW` = not solved within 25 minutes; rewritten the next day after studying the solution.
 
-| Tarih | # | Problem | Pattern | Zorluk | Süre (dk) | Durum |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-14 | 1 | Two Sum | Arrays & Hashing | Easy | | ✅ |
+| Date | # | Problem | Pattern | Difficulty  | Status |
+| --- | --- | --- | --- | --- | --- |
+| 2026-12-14 | 1 | Two Sum | Arrays & Hashing | Easy |  TODO |

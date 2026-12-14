@@ -1,29 +1,29 @@
 # leetcode-java
 
-Günlük DSA + LeetCode hattı (20-30 dk/gün). Çözümler Java 21, testler JUnit 5 + AssertJ.
+Daily DSA + LeetCode practice in Java 21, tested with JUnit 5 + AssertJ.
 
-## Yapı
+## Structure
 
 ```
-src/main/java/com/anil/leetcode/<pattern>/P<NNNN><ProblemAdi>.java
-src/test/java/com/anil/leetcode/<pattern>/P<NNNN><ProblemAdi>Test.java
+src/main/java/com/anil/leetcode/<pattern>/P<NNNN><ProblemName>.java
+src/test/java/com/anil/leetcode/<pattern>/P<NNNN><ProblemName>Test.java
 ```
 
-Pattern paketleri: `arrayshashing`, `twopointers`, `slidingwindow`, `stack`, `binarysearch`,
+Pattern packages: `arrayshashing`, `twopointers`, `slidingwindow`, `stack`, `binarysearch`,
 `linkedlist`, `trees`, `heap`, `design`, `graphs`, `dp`.
 
-## Kurallar
+## Conventions
 
-1. Her çözümün Javadoc'unda: link, pattern, yaklaşım, time/space complexity, trade-off.
-2. Her çözümün parametrik bir testi olur (edge case'ler dahil).
-3. 25 dakikada çözülemezse `PROGRESS.md`'de `REVIEW` olarak işaretle.
-4. Commit mesajı: `feat(arrayshashing): 1 two sum` (Conventional Commits).
+1. Each solution's Javadoc includes: link, pattern, approach, time/space complexity, trade-offs.
+2. Each solution has a parameterized test, including edge cases.
+3. If not solved within 25 minutes, mark it as `REVIEW` in `PROGRESS.md`.
+4. Commit messages follow Conventional Commits: `feat(arrayshashing): 1 two sum`.
 
-## Çalıştırma
+## Running
 
 ```bash
-mvn test                                   # tüm testler
-mvn test -Dtest=P0001TwoSumTest            # tek problem
+mvn test                          # all tests
+mvn test -Dtest=P0001TwoSumTest   # single problem
 ```
 
-İlerleme: [PROGRESS.md](PROGRESS.md)
+Progress: [PROGRESS.md](PROGRESS.md)
