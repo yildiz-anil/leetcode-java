@@ -7,3 +7,4 @@
 | 2026-12-14 | 1 | Two Sum | Arrays & Hashing | Easy |  ✅ |
 | 2026-12-15 | 217 | Contains Duplicate | Arrays & Hashing | Easy |  ✅ |
 | 2026-12-16 | 242 | Valid Anagram | Arrays & Hashing | Easy |  ✅ |
+| 2026-12-17 | 49 | Group Anagrams | Arrays & Hashing | Medium | REVIEW |
