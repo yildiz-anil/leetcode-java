@@ -20,9 +20,9 @@ public class P0049GroupAnagrams {
     public List<List<String>> groupAnagrams(String[] strs) {
         HashMap<String, List<String>> values = new HashMap<>();
         for (String str : strs) {
-            char[] charArray = str.toCharArray();
-            Arrays.sort(charArray);
-            String key = new String(charArray);
+            char[] chars = str.toCharArray();
+            Arrays.sort(chars);
+            String key = new String(chars);
             if (!values.containsKey(key)) {
                 values.put(key, new ArrayList<>());
             }
