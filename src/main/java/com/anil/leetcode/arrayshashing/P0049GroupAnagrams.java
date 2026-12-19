@@ -1,9 +1,6 @@
 package com.anil.leetcode.arrayshashing;
 
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.HashMap;
-import java.util.List;
+import java.util.*;
 
 /**
  * 49. Group Anagrams — https://leetcode.com/problems/group-anagrams/
@@ -18,11 +15,11 @@ import java.util.List;
  */
 public class P0049GroupAnagrams {
     public List<List<String>> groupAnagrams(String[] strs) {
-        HashMap<String, List<String>> values = new HashMap<>();
+        Map<String, List<String>> values = new HashMap<>();
         for (String str : strs) {
             char[] chars = str.toCharArray();
             Arrays.sort(chars);
-            String key = new String(chars);
+            String key = String.valueOf(chars);
             if (!values.containsKey(key)) {
                 values.put(key, new ArrayList<>());
             }
